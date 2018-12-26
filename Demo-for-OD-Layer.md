@@ -1,5 +1,3 @@
-## Demo for OD Layer
-
 > Let us use `dMap` to make an easy example.
 
 ### Map setup
