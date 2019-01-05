@@ -1,4 +1,4 @@
-## Options for OD
+<!-- ## Options for OD -->
 
 OD is a class that draw a trail according to the given two points, i.e. origin point and destination point. Options of OD is shown as following. 
 
